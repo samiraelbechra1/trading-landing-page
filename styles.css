@@ -1,0 +1,943 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    box-sizing: border-box;
+    color:white;
+    overflow-x: hidden;
+    background-color:  #0C081A;
+}*
+/* Nav Bar Wissal*/
+
+.navbar{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 70px;
+    position: relative;
+}
+.log {
+    width: 199px;
+    height: 54px;
+}
+.nav-links{
+ list-style: none;
+  display: flex;
+  flex-direction: revert; 
+  gap: 18px;
+  right: 170px;
+  top: 40px;
+}
+.nav-links a {
+    color:#d7d7e0;
+    text-decoration: none;
+    font-size: 20px;
+    transform: 0.3s ease;
+}
+.nav-links a:hover {
+    color: #FFFFFF;
+}
+.btn-signup{
+    padding: 10px 22px;
+    border: 1px solid #7f4bff;
+    border-radius: 10px;
+    color: #FFFFFF;
+    background: rgba(127, 75, 255, 0.15);
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s ease;
+
+}
+.btn-signup:hover {
+  background: rgba(127, 75, 255, 0.35);
+}
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 28px;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 3px;
+  transition: 0.3s ease;
+}
+/* Responsive */
+@media (max-width: 900px) {
+
+  .navbar {
+    padding: 22px 30px;
+  }
+
+  /* Hide desktop menu */
+  .nav-links,
+  .btn-signup {
+    display: none;
+  }
+
+  /* Show hamburger */
+  .hamburger {
+    display: flex;
+  }
+}
+
+
+  
+
+/* End Nav Bar*/
+
+/* Hero Section Samira*/
+.backround{
+  background-image:url('imges/Ellipse.png') ;
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: -1;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+}
+.HeroSection{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 61px;
+    
+}
+.HeroSectionOne{
+    color: #FFFFFF;
+    font-family: 'Roboto', sans-serif;
+    width: 675px;
+    padding-left: 37px;
+    margin-top: 74px;
+}
+.HeroSectionOne h1{
+    font-size: 56px;
+    width: 589px;
+    height: 210px;    
+    margin-bottom: 10px;
+}
+.HeroSectionOne h3{
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.btn-start{
+  padding: 14px 32px;
+  border: none;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(135deg, #8a4dff, #4d2cff);
+  box-shadow: 0 0 18px rgba(123, 56, 255, 0.4);
+  transition: 0.25s ease;
+  z-index: 1;
+}
+.btn-start:hover{
+    box-shadow: 0 0 28px rgba(123, 56, 255, 0.7);
+    transform: translateY(-2px);
+}
+.HeroSectionTwo{
+  position: relative;
+    top: -48px;
+    left: -24px;
+}
+
+.HeroSectionTwo .phoneOne{
+    width: 300px;
+    height: 560px;
+}
+.HeroSectionTwo .phoneTow{
+    width: 300px;
+    height: 560px;
+    top: 23px;
+    left: 186px;
+    position: absolute;
+    transform: rotate(13deg);
+}
+.HeroSectionThree h4{
+    color: #FFFFFF;
+   font-size: 24px;
+    margin: 13px;
+}
+.HeroSectionThree span{
+    color: #D9D9D9;
+    font-size: 18px;
+}
+.HeroSectionThree {
+    position: relative;
+    background-color: #6E64B533;
+    border: 1px solid #6E64B5;
+    border-radius: 16px;
+    width: 200px;
+    height: 90px;
+    text-align: center;
+    right: 36%;
+    top: 142px;
+    
+}
+
+.CardFeatures{
+    margin-top: 30px;
+   
+}
+.CardFeaturesOne{
+    margin-bottom: 40px;
+}
+
+.CardFeaturesOne h1{
+    text-align: center;
+    color: #FFFFFF;
+    padding-bottom: 22px;
+    font-size: 55px;
+}
+.CardFeaturesOne p{
+    text-align: center;
+    color:#E7E2E2;
+    font-size: 20px;
+
+}
+.FeaturesCart {
+    display: grid;   
+    grid-template-columns: 389px 389px 389px;
+    gap: 32px;
+    justify-content: center;
+    align-items: center;
+  
+}
+.MarketCarte {
+    border: #6E64B5 1px solid;
+    border-radius: 26px;
+    padding-top: 45px;
+    padding-right: 30px;
+    padding-bottom: 25px;
+    padding-left: 30px;
+    width: 389px;
+    height: 258px;
+    gap: 10px;
+    background:
+    linear-gradient(0deg, rgba(123,83,255,.12), rgba(123,83,255,.12)),
+    linear-gradient(180deg, rgba(255,250,250,0), rgba(120,157,255,.2));
+   
+}
+.MarketCarte img{
+    width: 44px;
+    height: 44px;
+}
+.MarketCarte h4{
+    color: #7B53FF;
+    margin-top: 25px;
+    font-size: 28px;
+    width: 371px;
+    height: 42px;
+   
+}
+.MarketCarte p {
+    color: #FFFFFF;
+    width: 371px;
+    height: 56px;
+    font-size: 18px;
+}
+
+/* End Hero Section Samira */
+
+/* Section Contuiner Nouhaila */
+.steps-container p{
+margin-bottom:20px;
+}
+.steps-container h3{
+    color: #7B53FF;
+    padding-top: 11px;
+    padding-bottom: 10px;
+}
+.section2 h1 {
+font-size: 44px;
+margin-bottom: 10px;
+}
+.section {
+text-align: center;
+padding: 60px 20px;
+}
+.steps-container{
+display: flex;
+justify-content: center;
+align-items: flex-start;
+gap: 40px;
+margin-top: 40px;
+}
+.lef, .righ{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.container{
+position: relative;
+text-align: center;
+padding: 80px 20px;
+z-index: 1;
+}
+.effect{
+    position: absolute;
+    left: 0;
+    top: -400px;
+    z-index: 0;
+}
+.effect img{
+    opacity: 0.7;
+    display: block;
+    width: 500px;
+}
+.step1, .step2, .step3, .step4{
+border: 2px #4A80F829;
+padding-left: 19px;
+padding-bottom: 0px;
+padding-right: 30px;
+background-color:  rgba(120, 157, 255, 0.1);
+border-radius: 12px;
+width: 230px;
+text-align: left;
+width: auto;
+}
+.step1{
+    margin-bottom: 50%;
+}
+.step2{
+    margin-top: 50%;
+}
+.step4{
+    margin-top: 50%;
+}
+.section2 {
+text-align: center;
+padding: 60px 20px;
+}
+.carts{
+display: flex;
+justify-content: center;
+gap: 40px;
+flex-wrap: wrap;
+}
+
+.card ul {
+line-height: 1.8;
+text-align: left;
+margin-top: 30px;
+
+}
+.btn {
+margin-top: 100px;
+display: block;
+width: 100%;
+padding: 12px;
+background-color:  #88859066;
+border: 6px  #ecdc2e66;
+text-align: center;
+border-radius: 9px;
+color: white;
+cursor: pointer;
+border: 1px solid gainsboro;
+}
+
+.btn:hover{
+    background-color: #7B53FF38;
+    color: white;
+    transition: 0.3s;
+}
+.btn-start{
+    color: #7B53FF;
+    background-color: #7B53FF38;
+    cursor: pointer;
+    border: 1px solid #7B53FF;
+    border-radius: 18px;
+    padding: 22px 50px 22px 50px;
+    font-size: 20px;
+    width: 259px;
+    height: 72px;
+    margin-top: 25px;
+}
+
+.btn-start:hover{
+    background-color: #7B53FF;
+    color: white;
+    transition: 0.3s;
+}
+
+.card{
+    border: 2px solid #7B53FF38 ;
+    border-radius: 15px;
+    padding: 20px 40px;
+    background-color: rgba(120, 157, 255, 0.1);
+    width: 316px;
+    height: 451px;
+     box-shadow: 0 8px 20px rgba(0,0,0,0.2); /* ajoute une ombre autour de chaque carte */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(123, 83, 255, 0.5);
+}
+.card:active {
+    background-color: #1c0c52; /* background plus foncé */
+    color: white;
+    transform: scale(1.05); /* légèrement plus grande */
+    box-shadow: 0 12px 30px gradient-linear(rgba(123, 83, 255, 0.203)); /* ombre plus prononcée */
+}
+
+.section2 p{
+ margin-bottom: 40px;
+}
+
+.prix{
+    border-bottom: 2px solid #7B53FF38 ;
+    padding-bottom: 0px;
+    text-align: left;
+}
+.pricing-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.pricing-list li {
+    position: relative;
+    padding-left: 28px;      
+    margin-bottom: 14px;
+    color: #ffffff;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+
+.pricing-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    font-size: 18px;
+    color: #b39bff;  
+    font-weight: bold;
+}
+/* Section Contuiner Nouhaila */
+
+/*  section Amina */
+
+.WTAS_title {
+    text-align:center;
+}
+
+.WTAS_title h2{
+    font-family: "Roboto", sans-serif;
+    color: #FFFFFF;
+    font-size: 44px;
+
+}
+.WTAS_title p{
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    color: #b0b3c3;
+    margin-top: 10px;
+    
+}
+.WTAS{
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  
+    
+}
+.Card-Section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+.carta img {
+  position: relative;
+  z-index: 5;
+    width: 76px;
+    height: 70px;
+    border-radius: 50%;
+    margin: 10px 20px;
+    /* position: relative;
+    left: -128px;
+    top: 32px; */
+}
+.carta{
+
+    padding: 40px 20px 50px 20px;
+    width: 347px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+    border-radius: 19px;
+    background: #4A80F829;
+    border: 1px solid rgba(123, 83, 255, 0.31);
+}
+.carta p{
+  position: relative;
+  z-index: 5;
+    font-size: 15px;
+    font-weight: 400;
+    color: #B0B3C3;
+    padding-left: 20px;
+    margin-top: 20px;
+}
+.Carta-title{
+  position: relative;
+  z-index: 5;
+    line-height: 1.2;
+    text-align: left;
+    padding-left: 20px;
+    margin-top: 20px;
+}
+.Carta-title h3{
+  position: relative;
+  z-index: 5;
+    font-size: 30px;
+    font-weight: 700;
+}
+.Carta-title h5{
+  position: relative;
+  z-index: 5;
+    font-size: 20px;
+    font-weight: 400;
+    color: #B0B3C3;
+}
+.cards_container{
+    width: 100%;
+    
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    /* position: relative;
+    top: 26px; */
+}
+
+.next{
+    width: 70px;
+    height: 15px;
+    margin-top: 50px;
+    opacity: 1;
+    
+    display: flex;
+    z-index: -1;
+}
+.effectt{
+    position: absolute;
+  right: 0;
+  top: 0;  
+ width: 50%;
+   height: 1200px;
+    z-index: 0;
+}
+/* .effectt img{
+    opacity: 0.7;
+    display: block;
+        position: absolute;
+
+    width: 500px;
+}  */
+
+.question {
+  max-width: 1100px;
+  margin: 60px auto;
+  display: grid;
+  grid-template-columns: 1.1fr 1.2fr;
+  gap: 60px;
+  padding: 0 20px;
+  top: 50px;
+  
+}
+
+.faq-left h2 {
+  font-size: 2.4rem;
+  margin-bottom: 16px;
+  color: #FFFFFF;
+}
+
+.faq-left p {
+  color: #b0b3c3;
+  line-height: 1.5;
+}
+.faq-left {
+    top: 44px;
+    position: relative;
+}
+/* Bloc à droite >--container--> */ 
+.faq-right {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+    z-index: 1;
+}
+
+.faq-item {
+  background: rgba(20, 23, 60, 0.9);
+  border-radius: 14px;
+  border: 1px solid rgba(123, 97, 255, 0.4);
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 16px 18px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 0.98rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.faq-question .icon {
+  width: 18px;
+  height: 18px;
+  
+}
+
+/* Réponse */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 18px;
+  color: #c3c6dd;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  
+}
+
+/* Quand l'item est ouvert */
+.faq-item.active .faq-answer {
+  max-height: 200px;      /* assez pour contenir ton texte */
+  padding-bottom: 14px;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .faq {
+    grid-template-columns: 1fr;
+
+  }
+}
+
+/* End section Amina */
+
+
+
+/* Footer Wissal */
+.tg-footer {
+  background: #0d0f28;
+  padding: 40px 60px;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+}
+
+.tg-footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.tg-logo img {
+  opacity: 0.65;
+  width: 355px;
+  height: 96px;
+
+}
+
+
+.tg-nav {
+  display: flex;
+  gap: 40px;
+}
+
+.tg-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s ease;
+}
+
+.tg-nav a:hover {
+  opacity: 0.7;
+}
+
+.tg-socials {
+  display: flex;
+  gap: 20px;
+}
+
+.tg-socials a {
+  width: 40px;
+  height: 40px;
+  background: #292d50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  font-size: 18px;
+  color: #b39cfe;
+  transition: 0.3s ease;
+}
+
+.tg-socials a:hover {
+  background: #3a3f66;
+}
+
+.tg-divider {
+  border: none;
+  border-top: 1px solid #2b2d45;
+  margin: 35px 0;
+}
+
+.tg-footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 15px;
+  opacity: 0.85;
+}
+
+.tg-links {
+  display: flex;
+  gap: 10px;
+}
+
+.tg-links a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.tg-links a:hover {
+  opacity: 0.7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tg-nav {
+    gap: 20px;
+  }
+}
+
+
+/*End footer wissal*/
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+  .HeroSection {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .HeroSectionOne {
+    width: 100%;
+    padding-left: 0;
+    margin-top: 20px;
+  }
+
+  .HeroSectionOne h1 {
+    width: 100%;
+    height: auto;
+    font-size: 42px;
+    line-height: 52px;
+  }
+
+  .HeroSectionOne h3 {
+    width: 100%;
+    font-size: 20px;
+  }
+
+  .HeroSectionTwo {
+    position: relative;
+    top: 0;
+    left: 0;
+    margin-top: 40px;
+  }
+
+  .phoneOne,
+  .phoneTow {
+    width: 240px !important;
+    height: auto !important;
+  }
+
+  .phoneTow {
+    left: 120px !important;
+    top: 20px !important;
+  }
+
+  .HeroSectionThree {
+    position: relative;
+    left: 0;
+    right: 0;
+    top: 10px ;
+  }
+}
+
+/* ================================
+   RESPONSIVE HERO FOR MOBILE
+================================ */
+@media (max-width: 768px) {
+  .HeroSectionOne h1 {
+    font-size: 34px;
+    line-height: 42px;
+  }
+
+  .HeroSectionOne h3 {
+    font-size: 18px;
+    margin-top: 15px;
+  }
+
+  .btn-start {
+    font-size: 16px;
+    padding: 12px 26px;
+  }
+
+  .phoneOne {
+    width: 200px !important;
+  }
+
+  .phoneTow {
+    width: 200px !important;
+    left: 90px !important;
+  }
+
+  .HeroSectionThree {
+    width: 180px;
+    height: auto;
+    padding: 12px 0;
+  }
+}
+
+/* ================================
+   RESPONSIVE CARD FEATURES
+================================ */
+
+@media (max-width: 1200px) {
+  .FeaturesCart {
+    grid-template-columns: repeat(2, 350px);
+    gap: 25px;
+  }
+
+  .MarketCarte {
+    width: 350px;
+    height: auto;
+  }
+}
+
+@media (max-width: 900px) {
+  .CardFeaturesOne h1 {
+    font-size: 40px;
+  }
+  .CardFeaturesOne p {
+    font-size: 18px;
+  }
+
+  .FeaturesCart {
+    grid-template-columns: repeat(1, 350px);
+  }
+
+  .MarketCarte {
+    width: 90%;
+    height: auto;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .CardFeaturesOne h1 {
+    font-size: 32px;
+  }
+  .CardFeaturesOne p {
+    font-size: 16px;
+  }
+
+  .FeaturesCart {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .MarketCarte {
+    width: 92%;
+    padding: 30px 20px;
+  }
+
+  .MarketCarte h4 {
+    font-size: 22px;
+  }
+
+  .MarketCarte p {
+    font-size: 16px;
+  }
+}
+
+/* ================================
+   TINY SCREENS (IPHONE SE)
+================================ */
+
+@media (max-width: 420px) {
+
+  .HeroSectionOne h1 {
+    font-size: 28px;
+  }
+
+  .HeroSectionOne h3 {
+    font-size: 16px;
+  }
+
+  .phoneOne,
+  .phoneTow {
+    width: 160px !important;
+  }
+
+  .phoneTow {
+    left: 60px !important;
+  }
+
+  .HeroSectionThree {
+    width: 150px;
+    font-size: 14px;
+  }
+
+  .MarketCarte {
+    padding: 25px 18px;
+  }
+
+  .MarketCarte img {
+    width: 36px;
+    height: 36px;
+  }
+}
